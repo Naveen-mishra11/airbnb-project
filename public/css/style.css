@@ -1,0 +1,134 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  flex: 1;
+}
+
+/* Navbar */
+.navbar {
+  background-color: white;
+  height: 5rem;
+}
+
+/* .navbar-nav{
+  margin-left: 160vh;
+} */
+
+/* Navbar Icon */
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+  padding: 1%;
+}
+
+.nav-link {
+  color: #222222 !important;
+}
+
+/* Footer */
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+  margin: 0.2rem;
+}
+
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f-info-socials i {
+  margin-right: 1rem;
+  font-size: 1.3rem;
+}
+
+.f-info {
+  height: 8rem;
+  text-align: center;
+  background-color: #dedada;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: space-evenly;
+}
+
+/* Cards */
+.listing-card {
+  border: none !important;
+  margin-bottom: 2rem;
+  margin-top: 1rem !important;
+}
+
+.card-img-top {
+  height: 15rem;
+  width: 100% !important;
+  border-radius: 1rem !important;
+  object-fit: cover !important;
+}
+
+.card-body {
+  padding: 0 !important;
+}
+
+.card-text p {
+  font-weight: 600 !important;
+}
+
+.row a {
+  text-decoration: none;
+}
+
+.card-img-overlay {
+  opacity: 0;
+  background-color: white;
+}
+
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+
+/* New Page */
+
+.add-btn {
+  background-color: #fe424d !important;
+  color: white !important;
+  border: none !important;
+  margin-bottom: 1rem;
+}
+
+/* Show Page */
+.show-img {
+  height: 30vh;
+}
+
+.show-btns {
+  display: flex;
+}
+
+.edit-btns {
+  margin-left: 0 !important;
+  margin-right: 1rem;
+  color: white !important;
+  background-color: #fe424d !important;
+  border: none !important;
+  margin-top: 1rem;
+}
+
+.edit-btns:hover {
+  opacity: 0.5;
+}
+
